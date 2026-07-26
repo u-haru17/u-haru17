@@ -1,16 +1,13 @@
-## Hi there 👋
+# 👋 Hi, I'm Haruto!
+🎓 University student from Japan  
+🏠 Living in Hyogo Prefecture  
+💻 Aspiring programmer currently at the begginer level  
+🚀 Driven by the goal of working in the IT industry in the future 
 
-<!--
-**u-haru17/u-haru17** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🔥 About Me
+- Working with **Python, HTML, CSS, JavaScript**
+- Focused on improving programming skills through hands-on projects
+- Working hard every day to improve my skills.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Tech Stack
+Python | HTML | CSS | JavaScript
